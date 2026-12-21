@@ -5,9 +5,9 @@
   "main": "index.ts",
   "type": "module",
   "scripts": {
-    "dev": "tsx watch index.ts",
-    "build": "tsc",
-    "start": "tsx index.ts",
+    "dev": "node init && tsx watch index.ts",
+    "build": "node init && tsc",
+    "start": "node init && tsx index.ts",
     "prisma:emit": "prisma contract emit",
     "postinstall": "prisma contract emit"
   },
@@ -26,6 +26,7 @@
     "fastify": "^5.12.1",
     "fastify-plugin": "^5.1.0",
     "ioredis": "^6.0.0",
+    "node-fetch": "^3.3.2",
     "socket.io": "^4.8.3"
   },
   "devDependencies": {
