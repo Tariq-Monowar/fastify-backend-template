@@ -5,9 +5,9 @@
   "main": "index.ts",
   "type": "module",
   "scripts": {
-    "dev": "node init && tsx watch index.ts",
-    "build": "node init && tsc",
-    "start": "node init && tsx index.ts",
+    "dev": "tsx watch index.ts",
+    "build": "tsc",
+    "start": "tsx index.ts",
     "prisma:emit": "prisma contract emit",
     "postinstall": "prisma contract emit"
   },
